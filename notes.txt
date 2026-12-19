@@ -1,6 +1,6 @@
 #This file is a demo for Class 8.
 
-My name is John W.
+My name is John.
 
 I want to take $300,000.
 
@@ -11,3 +11,5 @@ I want to be a Cloud Engineer.
 I want to live in Africa.
 
 I want my legacy to be children and descendants adaptable for the times to come. 
+
+I do not want to get stuck in space. I'm good on the ground. 
